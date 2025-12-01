@@ -12,11 +12,13 @@ Example:
 ```json
     {
       "levels": [
-        { "level": "0", "detail": { ... } },
-        { "level": "1", "detail": { ... } }
+        { "level": "1", "detail": { ... } },
+        { "level": "2", "detail": { ... } }
       ]
     }
 ```
+
+**Note that level 0 is the demo level, so it is not meant to be played as is.**
 
 ---
 
